@@ -1,8 +1,10 @@
-# learning-path
+==============================================================================
+AI-GENERATED CODE DISCLAIMER
+Portions of this repository, including this documentation, were generated with the assistance of an AI.
+Please review and test all code thoroughly before using it in a production environment.
+==============================================================================
 
-> **AI-GENERATED CODE DISCLAIMER**
-> Portions of this repository, including this documentation, were generated with the assistance of an AI.
-> Please review and test all code thoroughly before using it in a production environment.
+# learning-path
 
 Forever a student. Repo for documenting public learnings and certifications
 
@@ -10,11 +12,11 @@ Forever a student. Repo for documenting public learnings and certifications
 
 Here's a summary of the most recent developments in the repository:
 
-*   **2026-11-14**: Merged icons update ([#17](https://github.com/RateThePaladin/learning-path/pull/17))
-*   **2026-11-14**: Added npm sync icon ([`60198d4`](https://github.com/RateThePaladin/learning-path/commit/60198d4))
-*   **2026-11-14**: Added files via upload ([`a7733db`](https://github.com/RateThePaladin/learning-path/commit/a7733db))
-*   **2026-11-14**: Automated README and catalog documentation update ([`682ce64`](https://github.com/RateThePaladin/learning-path/commit/682ce64))
-*   **2026-11-13**: Added files via upload ([`5dfea91`](https://github.com/RateThePaladin/learning-path/commit/5dfea91))
+*   **2026-12-13**: Add files via upload ([`d44aaaa`](https://github.com/RateThePaladin/learning-path/commit/d44aaaa))
+*   **2026-11-14**: docs: auto-update README and catalog documentation [skip ci] ([`4043330`](https://github.com/RateThePaladin/learning-path/commit/4043330))
+*   **2026-11-14**: Merge pull request #17 from RateThePaladin/RateThePaladin-icons-1 ([#17](https://github.com/RateThePaladin/learning-path/pull/17))
+*   **2026-11-14**: npm sync icon ([`60198d4`](https://github.com/RateThePaladin/learning-path/commit/60198d4))
+*   **2026-11-14**: Add files via upload ([`a7733db`](https://github.com/RateThePaladin/learning-path/commit/a7733db))
 
 ## Repository Structure
 
